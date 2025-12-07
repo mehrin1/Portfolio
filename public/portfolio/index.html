@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-brand">Your Name</div>
+        <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+            <button id="theme-toggle" class="btn ghost small" type="button">Light</button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div>
+            <p class="eyebrow">Hello, I'm</p>
+            <h1 class="headline">Mehrin Binte Ibrahim</h1>
+            <p class="subhead">Full-stack developer focused on clean code and thoughtful UX.</p>
+            <div class="actions">
+                <a class="btn primary" href="#projects">View Projects</a>
+                <a class="btn ghost" href="#contact">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="page">
+        <section id="services" class="card">
+            <div class="section-header">
+                <h2>Services</h2>
+                <p>How I can help you ship.</p>
+            </div>
+            <div class="grid" id="services-grid"></div>
+        </section>
+
+        <section id="projects" class="card">
+            <div class="section-header">
+                <h2>Projects</h2>
+                <p>Here are some projects </p>
+            </div>
+            <div id="projects-grid" class="grid"></div>
+        </section>
+
+        <section id="testimonials" class="card">
+            <div class="section-header">
+                <h2>Testimonials</h2>
+                <p>What collaborators say.</p>
+            </div>
+            <div class="grid testimonials-grid" id="testimonials-grid"></div>
+        </section>
+
+        <section id="contact" class="card">
+            <div class="section-header">
+                <h2>Contact</h2>
+                <p>Send me a note and I'll reply soon.</p>
+            </div>
+            <form id="contact-form" class="form">
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="field">
+                    <label for="subject">Subject (optional)</label>
+                    <input type="text" id="subject">
+                </div>
+                <div class="field">
+                    <label for="body">Message</label>
+                    <textarea id="body" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn primary">Send</button>
+                <p id="status" class="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div>© 2025 Your Name</div>
+            <div class="footer-links">
+                <div class="footer-contact">
+                    <div>Email: you@example.com</div>
+                    <div>Phone: +1 (555) 123-4567</div>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/yourname" target="_blank" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12A11.5 11.5 0 0 0 8 23.14c.58.1.79-.25.79-.56v-2c-3.23.7-3.91-1.4-3.91-1.4a3.07 3.07 0 0 0-1.29-1.7c-1.05-.72.08-.71.08-.71a2.43 2.43 0 0 1 1.77 1.2 2.47 2.47 0 0 0 3.38 1 2.47 2.47 0 0 1 .73-1.54c-2.58-.29-5.3-1.29-5.3-5.73a4.51 4.51 0 0 1 1.2-3.13 4.2 4.2 0 0 1 .11-3.08s1-.33 3.3 1.2a11.4 11.4 0 0 1 6 0c2.28-1.53 3.27-1.2 3.27-1.2a4.2 4.2 0 0 1 .12 3.08A4.5 4.5 0 0 1 19.5 10c0 4.45-2.73 5.44-5.32 5.73a2.76 2.76 0 0 1 .79 2.15v3.18c0 .31.2.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/yourprofile" target="_blank" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 9H16V6h-2.5C10.93 6 10 7.57 10 9.88V12H8v3h2v6h3v-6h2.2l.3-3H13v-1.9c0-.62.16-1.1 1-1.1Z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/yourprofile" target="_blank" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1-.02 5 2.5 2.5 0 0 1 .02-5ZM3 8.98h4v12H3zm6.5 0h3.8v1.64h.05c.53-1 1.82-2.06 3.75-2.06 4 0 4.75 2.63 4.75 6.05v6.37h-4v-5.64c0-1.35-.02-3.08-1.88-3.08-1.88 0-2.17 1.47-2.17 2.98v5.74h-4z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
