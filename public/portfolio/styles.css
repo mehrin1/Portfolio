@@ -247,6 +247,41 @@ body.light .project-card {
     font-size: .9rem;
 }
 
+.highlight-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.highlight-card {
+    background: #0f172a;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    box-shadow: 0 6px 18px var(--shadow);
+    display: grid;
+    gap: 6px;
+}
+
+body.light .highlight-card {
+    background: #ffffff;
+}
+
+.highlight-card .repo-name {
+    font-weight: 700;
+    color: var(--text);
+}
+
+.highlight-card .repo-desc {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.highlight-card .repo-link {
+    color: #93c5fd;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
 .form {
     display: grid;
     gap: 12px;

@@ -1,14 +1,16 @@
-const API_BASE = 'http://127.0.0.1:8000/api';
+const API_BASE = window.location.origin.startsWith('file')
+  ? 'http://127.0.0.1:8000/api'
+  : `${window.location.origin}/api`;
 const staticServices = [
-  { title: 'Backend APIs', description: 'Laravel REST APIs with validation, auth, and clean data models.' },
-  { title: 'Frontend UX', description: 'Responsive, accessible UIs in vanilla JS with thoughtful interactions.' },
-  { title: 'Integrations', description: 'Connect services, automate workflows, and ship reliable deployments.' },
+  { title: 'Backend APIs', description: 'Laravel REST APIs with validation, auth, and tidy database design.' },
+  { title: 'Frontend UI', description: 'Responsive interfaces in vanilla JS with straightforward UX.' },
+  { title: 'Integrations', description: 'Connect services, wire up MySQL, and deploy without drama.' },
 ];
 
 const staticTestimonials = [
-  { quote: 'Delivered ahead of schedule with clear communication.', person: 'Alex R. · Product Manager' },
-  { quote: 'Great API design and documentation. Easy to onboard.', person: 'Jordan K. · Tech Lead' },
-  { quote: 'UI feels polished and fast. Accessibility was spot on.', person: 'Sam T. · Designer' },
+  { quote: 'Delivered ahead of schedule with clear communication.', person: 'Alex R. Aú Product Manager' },
+  { quote: 'Great API design and documentation. Easy to onboard.', person: 'Jordan K. Aú Tech Lead' },
+  { quote: 'UI feels polished and fast. Accessibility was spot on.', person: 'Sam T. Aú Designer' },
 ];
 
 function initThemeToggle() {
@@ -70,7 +72,7 @@ function loadTestimonials() {
   staticTestimonials.forEach((t) => {
     const card = document.createElement('article');
     card.className = 'testimonial';
-    card.innerHTML = `<p class="quote">“${t.quote}”</p><div class="person">${t.person}</div>`;
+    card.innerHTML = `<p class="quote">ƒ?o${t.quote}ƒ??</p><div class="person">${t.person}</div>`;
     grid.appendChild(card);
   });
 }
@@ -99,10 +101,10 @@ async function submitContact(event) {
       document.getElementById('contact-form').reset();
     } else {
       const err = await res.json().catch(() => ({}));
-      status.textContent = `Error: ${err.message || 'Failed to send'}`;
+      status.textContent = `Error: ${res.status} ${err.message || 'Failed to send'}`;
     }
   } catch (err) {
-    status.textContent = 'Network error';
+    status.textContent = 'Network error (is the server running at ' + API_BASE + ' ?)';
   }
 }
 
